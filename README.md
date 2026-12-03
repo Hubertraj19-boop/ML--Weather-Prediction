@@ -11,10 +11,10 @@ To write a program to predict daily temperature , PM2.5 pollution level and Ener
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+1. Import the required libraries, load the mall customer dataset, and check for missing values and dataset information.
+2.Apply the K-Means clustering algorithm with different cluster values to calculate WCSS and use the Elbow Method to find the optimal number of clusters.
+3.Train the K-Means model with 5 clusters, predict customer groups, and store the cluster labels in the dataset.
+4.Separate the customers based on clusters and visualize the customer segments using a scatter plot of Annual Income vs Spending Score.
 
 ## Program:
 ```
